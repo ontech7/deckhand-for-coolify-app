@@ -553,7 +553,9 @@ export default function SettingsScreen() {
                   size={20}
                   color={colors.text.muted}
                 />
-                <Text style={styles.linkRowText}>Disclaimer</Text>
+                <Text style={styles.linkRowText}>
+                  Disclaimer · Not affiliated with Coolify
+                </Text>
               </View>
             </Pressable>
           </View>

@@ -4,10 +4,10 @@ const IS_DEV = process.env.APP_VARIANT === "development";
 
 const config = ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
-  name: IS_DEV ? "Coolify Manager (Dev)" : "Coolify Manager",
+  name: IS_DEV ? "Deckhand (Dev)" : "Deckhand",
   slug: "coolifyManager",
   version: "1.5.0",
-  githubUrl: "https://github.com/ontech7/coolify-manager-app",
+  githubUrl: "https://github.com/ontech7/deckhand-app",
   orientation: "portrait",
   icon: "./assets/images/icon.png",
   scheme: IS_DEV ? "coolifymanager-dev" : "coolifymanager",
