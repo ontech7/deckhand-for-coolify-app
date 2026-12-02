@@ -51,7 +51,7 @@ const config = ({ config }: ConfigContext): ExpoConfig => ({
       "expo-splash-screen",
       {
         image: "./assets/images/adaptive-icon.png",
-        imageWidth: 240,
+        imageWidth: 290,
         backgroundColor: "#16213E",
       },
     ],
