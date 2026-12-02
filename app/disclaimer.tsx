@@ -61,7 +61,7 @@ export default function DisclaimerScreen() {
           { paddingBottom: insets.bottom + spacing["3xl"] },
         ]}
       >
-        <Section icon="api" title="Official Coolify API">
+        <Section icon="api" title="Uses the Coolify API">
           This app communicates with your servers exclusively through the
           official Coolify API. Your credentials stay on your device and are
           sent only to the instances you configure.

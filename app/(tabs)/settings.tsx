@@ -791,8 +791,10 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: spacing.md,
+    flexShrink: 1,
   },
   linkRowText: {
+    flexShrink: 1,
     fontSize: 14,
     fontWeight: "500",
     color: colors.text.primary,
