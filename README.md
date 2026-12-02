@@ -33,8 +33,8 @@ A React Native (Expo SDK) app to manage your <a href="https://coolify.io/">Cooli
 ## Quick Start
 
 ```bash
-git clone https://github.com/ontech7/deckhand-app.git
-cd deckhand-app
+git clone https://github.com/ontech7/deckhand-for-coolify-app.git
+cd deckhand-for-coolify-app
 yarn install
 yarn start
 ```
